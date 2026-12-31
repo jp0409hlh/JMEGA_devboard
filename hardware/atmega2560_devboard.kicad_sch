@@ -6,7 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "atmega2560 dev board")
-		(rev "1")
+		(date "2026-12-30")
+		(rev "1.0")
+		(company "jp0409hlh")
 	)
 	(lib_symbols
 		(symbol "4xxx:4050"
@@ -12325,6 +12327,12 @@
 		(uuid "b037d1b7-03d5-4634-b184-5dc1d19103cc")
 	)
 	(junction
+		(at 175.26 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1808258-f3e3-4fa2-90c5-fccc40735829")
+	)
+	(junction
 		(at 226.06 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12409,6 +12417,24 @@
 		(uuid "e1724d93-b916-4330-adaf-c3bf47c2e9ce")
 	)
 	(junction
+		(at 175.26 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e22141d6-bc28-49c4-aee0-bd7e3c1096c4")
+	)
+	(junction
+		(at 175.26 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4c8e940-79c8-4e20-a794-7aa940307fde")
+	)
+	(junction
+		(at 175.26 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e721f1db-f362-48dd-bb35-bcac766225a7")
+	)
+	(junction
 		(at 238.76 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12461,12 +12487,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f61ba7b5-943a-49e9-b7ec-32979b51ec94")
-	)
-	(junction
-		(at 226.06 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8c0a5b7-b66d-4b24-a8d1-dce77b75732c")
 	)
 	(junction
 		(at 383.54 48.26)
@@ -12533,6 +12553,10 @@
 	(no_connect
 		(at 367.03 58.42)
 		(uuid "65280371-ef0a-44a6-9105-7e01556f5e1d")
+	)
+	(no_connect
+		(at 227.33 226.06)
+		(uuid "794f5a7d-152c-4665-93eb-0e6d70f72400")
 	)
 	(no_connect
 		(at 346.71 48.26)
@@ -13400,7 +13424,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 226.06) (xy 226.06 231.14)
+			(xy 226.06 220.98) (xy 226.06 231.14)
 		)
 		(stroke
 			(width 0)
@@ -14880,16 +14904,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 220.98) (xy 226.06 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ca65bad-f13d-4aee-b990-ac925d2a21f7")
-	)
-	(wire
-		(pts
 			(xy 295.91 158.75) (xy 302.26 158.75)
 		)
 		(stroke
@@ -15130,13 +15144,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 43.18) (xy 180.34 44.45)
+			(xy 175.26 30.48) (xy 175.26 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "794d4353-cb96-403c-98c0-841176d1e3e5")
+		(uuid "794beaa1-13e2-4a1e-bde6-4b52abc75104")
 	)
 	(bus
 		(pts
@@ -15270,6 +15284,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 35.56) (xy 175.26 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8057594a-59db-4c8e-befb-172e2d95afb6")
+	)
+	(wire
+		(pts
 			(xy 124.46 48.26) (xy 133.35 48.26)
 		)
 		(stroke
@@ -15377,6 +15401,16 @@
 			(type default)
 		)
 		(uuid "885a5ec2-958e-4937-aec5-d896999b86d2")
+	)
+	(wire
+		(pts
+			(xy 165.1 35.56) (xy 175.26 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "885ef2da-fc0b-4934-b32f-077e5c1b3613")
 	)
 	(wire
 		(pts
@@ -15870,6 +15904,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 20.32) (xy 175.26 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a568e37b-fcab-423c-9b26-d65d7995590b")
+	)
+	(wire
+		(pts
 			(xy 327.66 151.13) (xy 344.17 151.13)
 		)
 		(stroke
@@ -15877,6 +15921,16 @@
 			(type default)
 		)
 		(uuid "a66afc40-d050-4e9f-8278-237b4e2ee704")
+	)
+	(wire
+		(pts
+			(xy 165.1 25.4) (xy 175.26 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68ec8f1-5ab7-4a43-a661-20f35df0b1f8")
 	)
 	(wire
 		(pts
@@ -17240,13 +17294,13 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 226.06) (xy 227.33 226.06)
+			(xy 175.26 25.4) (xy 175.26 27.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0f4c28c-793e-49c9-970e-24697e904268")
+		(uuid "f10fe324-22b9-4c72-9e09-838c56708f4d")
 	)
 	(wire
 		(pts
@@ -20588,7 +20642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 246.38 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -20600,6 +20654,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/fpnjhz4h"
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4g1XxlC"
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C403524.html?s_z=n_q_ERJ-3GEYJ680V"
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 246.38 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -20749,7 +20847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 43.18 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -20772,6 +20870,50 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 43.18 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 43.18 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 43.18 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 43.18 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
 			(at 43.18 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -20839,7 +20981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 210.82 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -20852,6 +20994,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/934dqz3d"
+			(at 210.82 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4lCCx8K"
+			(at 210.82 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C844802.html?s_z=n_q_CRCW0603680RFKEA"
+			(at 210.82 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 210.82 229.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20920,7 +21106,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1003_C0G_SMD"
 			(at 220.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -20932,6 +21118,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 220.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zfh97vtw"
+			(at 220.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4up0oei"
+			(at 220.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C452744.html?s_z=n_q_C0402C220J5GACTU"
+			(at 220.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 220.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -21002,7 +21232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 82.55 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21014,6 +21244,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 82.55 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21161,7 +21435,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 115.57 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21173,6 +21447,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 115.57 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 115.57 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 115.57 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 115.57 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 115.57 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21321,7 +21639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 135.89 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -21333,6 +21651,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 135.89 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 135.89 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 135.89 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 135.89 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 135.89 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -21518,6 +21880,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/zqj0hbjb"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4Bfnkzg"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C6187.html?s_z=n_q_AMS1117-5.0"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "EVVO"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "32e06f5d-9782-40ab-b170-d930ab360f10")
 		)
@@ -21590,6 +21996,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 173.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 173.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 173.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 173.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 173.99 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -21699,6 +22149,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 171.45 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 171.45 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 171.45 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 171.45 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1d068073-047a-4df6-9758-957b8a976302")
 		)
@@ -21771,6 +22265,50 @@
 			)
 		)
 		(property "Description" "1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, SOP-32"
+			(at 356.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zzhzdnn2"
+			(at 356.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4meR9Lu"
+			(at 356.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C1351203.html?s_z=n_q_AS6C1008-55SIN"
+			(at 356.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Alliancce Memory"
 			(at 356.87 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -21929,7 +22467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_6x6_mm_tact_switches.pdf"
 			(at 163.83 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -21941,6 +22479,50 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 163.83 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/qpww74bq"
+			(at 163.83 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4k1b6nL"
+			(at 163.83 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C4364294.html?s_z=n_q_1301.9302"
+			(at 163.83 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SCHURTER"
 			(at 163.83 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -22021,6 +22603,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 59.69 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 59.69 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 59.69 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 59.69 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 59.69 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22287,6 +22913,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/zh04jrpp"
+			(at 314.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/47QKLls"
+			(at 314.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C15999.html?s_z=n_q_USBLC6-2P6"
+			(at 314.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STmicroelectronics"
+			(at 314.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "cd707b9c-dedf-453d-b0c7-7c88a49cdd84")
 		)
@@ -22537,6 +23207,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/57m2df7c"
+			(at 180.34 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YU1ClW"
+			(at 180.34 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C12889.html?s_z=n_q_B230A-13-F"
+			(at 180.34 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
+			(at 180.34 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9b8f1f0f-4821-4727-84bb-f0bb19c1cbb8")
 		)
@@ -22619,6 +23333,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 269.24 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 269.24 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "138d0e71-718e-46ec-b70e-cc80c2ab7af3")
 		)
@@ -22674,7 +23432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 138.43 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -22687,6 +23445,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 138.43 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 138.43 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 138.43 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 138.43 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 138.43 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22793,6 +23595,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 71.12 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 71.12 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 71.12 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 71.12 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "45eee293-35d5-4525-9c4d-983a3bfe8fb3")
 		)
@@ -22889,7 +23735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 49.53 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -22901,6 +23747,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 49.53 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 49.53 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 49.53 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 49.53 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 49.53 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -23222,6 +24112,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 59.69 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 59.69 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 59.69 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 59.69 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bb9babe4-0965-496d-bd27-3c7dd5779947")
 		)
@@ -23301,7 +24235,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 43.18 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -23324,6 +24258,50 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
 			(at 43.18 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -23393,7 +24371,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 158.75 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -23405,6 +24383,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 158.75 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 158.75 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 158.75 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 158.75 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 158.75 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -23505,6 +24527,50 @@
 			)
 		)
 		(property "Description" "8-bit Latch 3-state outputs"
+			(at 314.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/fwwrfqq3"
+			(at 314.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4Cl9Diz"
+			(at 314.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C6759.html?s_z=n_q_SN74HC573APWR"
+			(at 314.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 314.96 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -23630,7 +24696,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 344.17 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -23642,6 +24708,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 344.17 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 344.17 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 344.17 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 344.17 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 344.17 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -23724,6 +24834,50 @@
 			)
 		)
 		(property "Description" "Hex Buffer"
+			(at 31.75 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 31.75 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 31.75 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 31.75 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 31.75 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -23981,7 +25135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 148.59 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -23994,6 +25148,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 148.59 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zqqpt5dd"
+			(at 148.59 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4umFjkJ"
+			(at 148.59 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C403479.html?s_z=n_q_ERJ-3GEYJ331V"
+			(at 148.59 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 148.59 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24075,6 +25273,50 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
+			(at 306.07 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 306.07 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 306.07 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 306.07 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 306.07 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -24213,7 +25455,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.susumu.co.jp/dl/?filename=n_catalog_partition01_en.pdf&type=application/pdf"
 			(at 210.82 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -24226,6 +25468,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/5bn7c34f"
+			(at 210.82 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4B7h6kP"
+			(at 210.82 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C328642.html?s_z=n_q_RG1608P-152-B-T5"
+			(at 210.82 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
+			(at 210.82 223.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24305,6 +25591,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 59.69 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 59.69 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 59.69 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 59.69 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 59.69 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24402,6 +25732,50 @@
 			)
 		)
 		(property "Description" "Hex Buffer"
+			(at 71.12 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 71.12 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 71.12 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 71.12 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 71.12 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -24582,7 +25956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_6x6_mm_tact_switches.pdf"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -24594,6 +25968,50 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 45.72 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/qpww74bq"
+			(at 45.72 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4k1b6nL"
+			(at 45.72 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C4364294.html?s_z=n_q_1301.9302"
+			(at 45.72 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SCHURTER"
 			(at 45.72 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -24740,7 +26158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 238.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -24752,6 +26170,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 238.76 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/b0t1w748"
+			(at 238.76 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4j72wC7"
+			(at 238.76 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C116378.html?s_z=n_q_C0603C103K5RACTU"
+			(at 238.76 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 238.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -24779,7 +26241,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 180.34 43.18 0)
+		(at 180.34 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24787,10 +26249,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3c06b7af-d36d-4c6e-9e28-50406a1f9742")
 		(property "Reference" "#PWR025"
-			(at 180.34 46.99 0)
+			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24801,7 +26262,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 180.34 38.1 0)
+			(at 183.134 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24811,7 +26272,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 43.18 0)
+			(at 180.34 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24822,7 +26283,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 43.18 0)
+			(at 180.34 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24833,7 +26294,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 180.34 43.18 0)
+			(at 180.34 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24996,6 +26457,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 153.67 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 153.67 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 153.67 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 153.67 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "94563dbc-ae07-4d06-a1bd-c5159d7d2218")
 		)
@@ -25136,7 +26641,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 307.34 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -25149,6 +26654,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 307.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/c4qrfd81"
+			(at 307.34 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4eXoTbX"
+			(at 307.34 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C123727.html?s_z=n_q_ERJ-3EKF5101V"
+			(at 307.34 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 307.34 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25216,7 +26765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_6x6_mm_tact_switches.pdf"
 			(at 149.86 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -25228,6 +26777,50 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 149.86 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/qpww74bq"
+			(at 149.86 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4k1b6nL"
+			(at 149.86 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C4364294.html?s_z=n_q_1301.9302"
+			(at 149.86 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SCHURTER"
 			(at 149.86 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -25373,7 +26966,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/EC11E18244A5/"
 			(at 171.45 260.096 0)
 			(hide yes)
 			(show_name no)
@@ -25385,6 +26978,50 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 171.45 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/h3ddq25n"
+			(at 171.45 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3XSl4PM"
+			(at 171.45 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C255515.html?s_z=n_q_EC11E18244A5"
+			(at 171.45 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Alps Alphine"
 			(at 171.45 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -25461,7 +27098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.susumu.co.jp/dl/?filename=n_catalog_partition01_en.pdf&type=application/pdf"
 			(at 210.82 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -25474,6 +27111,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/5bn7c34f"
+			(at 210.82 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4B7h6kP"
+			(at 210.82 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C328642.html?s_z=n_q_RG1608P-152-B-T5"
+			(at 210.82 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
+			(at 210.82 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25697,7 +27378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 59.69 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -25709,6 +27390,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.69 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 59.69 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 59.69 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 59.69 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 59.69 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -25778,7 +27503,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 142.24 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -25790,6 +27515,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 142.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 142.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 142.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 142.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 142.24 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -25877,7 +27646,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080640004.pdf"
 			(at 246.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -25889,6 +27658,50 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/1rtd1t14"
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fTPmb4"
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
 			(at 246.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -25956,7 +27769,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/AOA0000C331.pdf"
 			(at 53.34 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -25968,6 +27781,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 53.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rj0hdp9b"
+			(at 53.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4tqFTxq"
+			(at 53.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C441927.html?s_z=n_q_ERJ-PA3F1002V"
+			(at 53.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 53.34 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -26037,7 +27894,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 373.38 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -26050,6 +27907,50 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 373.38 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 373.38 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 373.38 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 373.38 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 373.38 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26193,7 +28094,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 210.82 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26206,6 +28107,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/934dqz3d"
+			(at 210.82 242.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4lCCx8K"
+			(at 210.82 242.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C844802.html?s_z=n_q_CRCW0603680RFKEA"
+			(at 210.82 242.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 210.82 242.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26272,7 +28217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/AOA0000C331.pdf"
 			(at 226.06 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -26285,6 +28230,50 @@
 		)
 		(property "Description" "Resistor"
 			(at 226.06 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rj0hdp9b"
+			(at 226.06 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4tqFTxq"
+			(at 226.06 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C441927.html?s_z=n_q_ERJ-PA3F1002V"
+			(at 226.06 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 226.06 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26351,7 +28340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 157.48 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -26364,6 +28353,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 157.48 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 157.48 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 157.48 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 157.48 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 157.48 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26402,6 +28435,83 @@
 				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
 					(reference "RN1")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 165.1 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57bb032f-42fd-4e20-a73a-101fba068136")
+		(property "Reference" "#PWR067"
+			(at 165.1 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 164.846 21.844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 165.1 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f07b0d31-7161-451a-a0e4-819958222458")
+		)
+		(instances
+			(project "atmega2560_devboard"
+				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
+					(reference "#PWR067")
+					(unit 1)
 				)
 			)
 		)
@@ -26473,6 +28583,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 269.24 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 269.24 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da9dc913-c122-4ba7-985d-5f95ca041291")
 		)
@@ -26530,7 +28684,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwt.pdf"
 			(at 219.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -26542,6 +28696,50 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
+			(at 219.71 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rmb7b01v"
+			(at 219.71 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fUuAIk"
+			(at 219.71 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C445070.html?s_z=n_q_UWT1E100MCL1GB"
+			(at 219.71 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
 			(at 219.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -26612,7 +28810,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 210.82 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -26624,6 +28822,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 210.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/0fdqw088"
+			(at 210.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4AMhbtD"
+			(at 210.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C2167386.html?s_z=n_q_C0603C105K4RACTU"
+			(at 210.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 210.82 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -26772,7 +29014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/43/CL10X106MO8NRNC_Spec.pdf"
 			(at 38.1 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -26784,6 +29026,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/m3n57zqz"
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4CfKrL3"
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C3039688.html?s_z=n_q_CL10X106MO8NRNC"
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 38.1 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -26932,7 +29218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 43.18 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -26955,6 +29241,50 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 43.18 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 43.18 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 43.18 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 43.18 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
 			(at 43.18 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -27025,7 +29355,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 58.42 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -27037,6 +29367,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 58.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 58.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 58.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 58.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 58.42 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -27125,7 +29499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 158.75 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -27148,6 +29522,50 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 158.75 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 158.75 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 158.75 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 158.75 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
 			(at 158.75 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -27472,6 +29890,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/57m2df7c"
+			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YU1ClW"
+			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C12889.html?s_z=n_q_B230A-13-F"
+			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
+			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3293bdb7-ab3d-48e9-8bee-43487cd0b643")
 		)
@@ -27543,6 +30005,50 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 285.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/tr4v5nq0"
+			(at 285.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3X23YOF"
+			(at 285.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C3025063.html?s_z=n_q_USB4105-GF-A-060"
+			(at 285.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "GCT"
 			(at 285.75 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -27756,6 +30262,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9fc0994f-5e95-48ed-9de9-e9facfa0b73b")
 		)
@@ -27892,7 +30442,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 60.96 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -27905,6 +30455,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 60.96 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 60.96 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 60.96 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 60.96 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 60.96 165.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28297,7 +30891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.tensility.com/pdffiles/54-00166.pdf"
 			(at 207.01 79.756 0)
 			(hide yes)
 			(show_name no)
@@ -28309,6 +30903,50 @@
 			)
 		)
 		(property "Description" "DC Barrel Jack"
+			(at 205.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rqw8jcr7"
+			(at 205.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 205.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C19857269.html?s_z=n_q_54-00166"
+			(at 205.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Tensility"
 			(at 205.74 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28609,7 +31247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -28622,6 +31260,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zqqpt5dd"
+			(at 148.59 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4umFjkJ"
+			(at 148.59 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C403479.html?s_z=n_q_ERJ-3GEYJ331V"
+			(at 148.59 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 148.59 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28688,7 +31370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -28701,6 +31383,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 143.51 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zqqpt5dd"
+			(at 143.51 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4umFjkJ"
+			(at 143.51 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C403479.html?s_z=n_q_ERJ-3GEYJ331V"
+			(at 143.51 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 143.51 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28769,7 +31495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 154.94 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -28781,6 +31507,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 154.94 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 154.94 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 154.94 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 154.94 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 154.94 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -28878,6 +31648,50 @@
 			)
 		)
 		(property "Description" "Hex Buffer"
+			(at 71.12 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 71.12 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 71.12 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 71.12 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 71.12 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -29139,7 +31953,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 165.1 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -29151,6 +31965,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/jvndztp4"
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4AVDvRU"
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C278641.html?s_z=n_q_ERJ-3GEYJ472V"
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 165.1 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -29231,6 +32089,50 @@
 			)
 		)
 		(property "Description" "Hex Buffer"
+			(at 90.17 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 90.17 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 90.17 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 90.17 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 90.17 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -29414,7 +32316,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 383.54 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -29427,6 +32329,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 383.54 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 383.54 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 383.54 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 383.54 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 383.54 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29511,7 +32457,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 243.84 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29523,6 +32469,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 243.84 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/fpnjhz4h"
+			(at 243.84 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4g1XxlC"
+			(at 243.84 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C403524.html?s_z=n_q_ERJ-3GEYJ680V"
+			(at 243.84 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 243.84 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29591,7 +32581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 146.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -29604,6 +32594,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 146.05 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 146.05 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 146.05 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 146.05 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 146.05 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29652,7 +32686,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -29702,6 +32736,50 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 130.81 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 130.81 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 130.81 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 130.81 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 130.81 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -29866,6 +32944,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/fjbrrwmp"
+			(at 228.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3WkZpis"
+			(at 228.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C89826.html?s_z=n_q_LP2985A-33DBVR"
+			(at 228.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 228.6 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "e28b1a2a-7688-41eb-a43a-6dd434067278")
 		)
@@ -29932,7 +33054,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 307.34 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -29945,6 +33067,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 307.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/c4qrfd81"
+			(at 307.34 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4eXoTbX"
+			(at 307.34 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C123727.html?s_z=n_q_ERJ-3EKF5101V"
+			(at 307.34 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 307.34 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30113,6 +33279,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 269.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 269.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "93e9ed9b-4b34-42c3-9131-bbdf661bb8aa")
 		)
@@ -30168,7 +33378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_6x6_mm_tact_switches.pdf"
 			(at 181.61 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -30180,6 +33390,50 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 181.61 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/qpww74bq"
+			(at 181.61 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4k1b6nL"
+			(at 181.61 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C4364294.html?s_z=n_q_1301.9302"
+			(at 181.61 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SCHURTER"
 			(at 181.61 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -30250,7 +33504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 171.45 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -30262,6 +33516,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 171.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 171.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 171.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 171.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 171.45 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -30347,7 +33645,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/B120_B-B160_B.pdf"
 			(at 58.42 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -30360,6 +33658,50 @@
 		)
 		(property "Description" "Schottky diode"
 			(at 58.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/47f7t35z"
+			(at 58.42 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4kbiHyS"
+			(at 58.42 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C134421.html?s_z=n_q_B120-13-F"
+			(at 58.42 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30428,7 +33770,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/858/LTST-C190GKT.pdf"
 			(at 383.54 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -30461,6 +33803,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/1tw03dhp"
+			(at 383.54 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4toBnQ0"
+			(at 383.54 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C125093.html?s_z=n_q_LTST-C190GKT"
+			(at 383.54 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
+			(at 383.54 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c4a9d30e-96f0-46bc-b6f0-87acdad714e0")
 		)
@@ -30483,7 +33869,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -30543,6 +33929,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 152.4 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 152.4 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 152.4 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 152.4 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c6028f3d-a57a-48fe-ba67-04315fbc6ebd")
 		)
@@ -30550,6 +33980,147 @@
 			(project "atmega2560_devboard"
 				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x08_Socket")
+		(at 180.34 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad789d35-603e-438c-9273-4230edc3b133")
+		(property "Reference" "J13"
+			(at 182.118 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x08_Socket"
+			(at 184.658 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 180.34 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 180.34 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 180.34 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 180.34 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "71794ba9-d1d6-4456-bb30-976ebbd9a95d")
+		)
+		(pin "4"
+			(uuid "58efee95-0cf7-41dc-bd3a-076fcafc979d")
+		)
+		(pin "1"
+			(uuid "19337529-8070-4b54-b641-cede9e9abb30")
+		)
+		(pin "8"
+			(uuid "caacb9f8-3083-47c4-8883-80652c614e0e")
+		)
+		(pin "3"
+			(uuid "117bfeeb-bc88-40e9-9fdf-470ff1b6c00a")
+		)
+		(pin "5"
+			(uuid "a525fe5d-d08a-43d5-ad9e-493f0b305d05")
+		)
+		(pin "6"
+			(uuid "d7d26b6b-9748-4e82-a3e1-4e49a1b1ab76")
+		)
+		(pin "7"
+			(uuid "44e29502-8569-4455-a59b-181212a783a7")
+		)
+		(instances
+			(project "atmega2560_devboard"
+				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -30599,7 +34170,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 173.99 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -30611,6 +34182,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 173.99 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 173.99 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 173.99 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 173.99 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 173.99 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -30851,7 +34466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ecsxtal.com/store/pdf/CSM-3X.pdf"
 			(at 227.33 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -30863,6 +34478,50 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
+			(at 227.33 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mt5w32rb"
+			(at 227.33 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4kFJwN2"
+			(at 227.33 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C387623.html?s_z=n_q_ECS-160-20-3X-TR"
+			(at 227.33 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ECS"
 			(at 227.33 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -30930,7 +34589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 60.96 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -30943,6 +34602,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 60.96 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 60.96 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 60.96 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 60.96 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 60.96 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31052,6 +34755,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 320.04 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 320.04 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 320.04 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 320.04 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "atmega2560_devboard"
 				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
@@ -31104,7 +34851,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/198571/hd15-sn-24-data-sheet.pdf"
 			(at 210.82 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -31116,6 +34863,50 @@
 			)
 		)
 		(property "Description" "15-pin D-SUB connector, socket (female), High density (3 columns), Triple Row, Generic, VGA-connector"
+			(at 234.95 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/5nz5w7zd"
+			(at 234.95 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3WhydRI"
+			(at 234.95 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C17663480.html?s_z=n_q_HD15-SN-24"
+			(at 234.95 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Adam Tech"
 			(at 234.95 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -31187,7 +34978,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -31237,6 +35028,50 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 323.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 323.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 323.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 323.85 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 323.85 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -31403,6 +35238,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 334.01 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 334.01 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 334.01 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 334.01 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "atmega2560_devboard"
 				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
@@ -31531,7 +35410,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/B120_B-B160_B.pdf"
 			(at 228.6 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -31543,6 +35422,50 @@
 			)
 		)
 		(property "Description" "Schottky diode"
+			(at 228.6 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/47f7t35z"
+			(at 228.6 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4kbiHyS"
+			(at 228.6 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C134421.html?s_z=n_q_B120-13-F"
+			(at 228.6 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
 			(at 228.6 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -31711,6 +35634,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/zp3vz3qz"
+			(at 237.49 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3Y11NvC"
+			(at 237.49 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C235983.html?s_z=n_q_MM3Z10VST1G"
+			(at 237.49 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 237.49 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46381844-2a1f-4edd-8434-dd76710089f1")
 		)
@@ -31770,7 +35737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 66.04 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -31792,6 +35759,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 66.04 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 66.04 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 66.04 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 66.04 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b815c56e-2d9e-49a4-920b-bf43c0d6fdde")
 		)
@@ -31802,6 +35813,83 @@
 			(project "atmega2560_devboard"
 				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 175.26 20.32 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "baad33d6-13ee-4dac-a0ad-c08bf284cd84")
+		(property "Reference" "#PWR068"
+			(at 168.91 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.688 20.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abf068c7-a47a-48c6-8a72-46c6bb1fe441")
+		)
+		(instances
+			(project "atmega2560_devboard"
+				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -31851,7 +35939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/858/LTST-C190GKT.pdf"
 			(at 372.11 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -31875,6 +35963,50 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 372.11 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/1tw03dhp"
+			(at 372.11 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4toBnQ0"
+			(at 372.11 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C125093.html?s_z=n_q_LTST-C190GKT"
+			(at 372.11 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
+			(at 372.11 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31943,7 +36075,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 243.84 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -31967,6 +36099,50 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 243.84 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 243.84 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 243.84 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 243.84 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
+			(at 243.84 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32037,7 +36213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 354.33 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -32049,6 +36225,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 354.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 354.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 354.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 354.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 354.33 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -32208,6 +36428,50 @@
 			)
 		)
 		(property "Description" "16MHz, 256kB Flash, 8kB SRAM, 4kB EEPROM, JTAG, TQFP-100"
+			(at 104.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/nmnqwbm3"
+			(at 104.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3Wf9YDL"
+			(at 104.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C22460.html?s_z=n_q_ATMEGA2560-16AU"
+			(at 104.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
 			(at 104.14 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -32572,7 +36836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 43.18 254 0)
 			(hide yes)
 			(show_name no)
@@ -32584,6 +36848,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 43.18 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 43.18 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 43.18 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 43.18 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 43.18 254 0)
 			(hide yes)
 			(show_name no)
@@ -32729,7 +37037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/system/files?file=dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_decoupling_mlz1608_en.pdf"
 			(at 107.95 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -32742,6 +37050,50 @@
 		)
 		(property "Description" "Inductor with ferrite core"
 			(at 107.95 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rmw87hw8"
+			(at 107.95 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4APfACS"
+			(at 107.95 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C194437.html?s_z=n_q_MLZ1608N100LT000"
+			(at 107.95 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 107.95 29.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32767,6 +37119,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 165.1 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4ad2844-24bd-4792-975a-15d832b0f3b6")
+		(property "Reference" "#PWR066"
+			(at 165.1 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 165.1 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 165.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2af5ec9e-ad4e-4a05-bc43-c2704d5a850c")
+		)
+		(instances
+			(project "atmega2560_devboard"
+				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x08_Socket")
 		(at 153.67 27.94 0)
 		(unit 1)
@@ -32778,7 +37208,7 @@
 		(dnp no)
 		(uuid "c54d16c4-8d4a-4d85-a578-4680056e38d2")
 		(property "Reference" "J1"
-			(at 164.338 27.178 0)
+			(at 157.988 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32788,7 +37218,7 @@
 			)
 		)
 		(property "Value" "Conn_01x08_Socket"
-			(at 164.338 29.718 0)
+			(at 155.448 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32821,6 +37251,50 @@
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 153.67 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 153.67 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 153.67 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 153.67 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 153.67 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33061,7 +37535,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 210.82 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -33074,6 +37548,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/934dqz3d"
+			(at 210.82 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4lCCx8K"
+			(at 210.82 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C844802.html?s_z=n_q_CRCW0603680RFKEA"
+			(at 210.82 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 210.82 217.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33219,7 +37737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 360.68 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33231,6 +37749,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 360.68 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 360.68 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 360.68 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 360.68 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 360.68 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33453,7 +38015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 53.34 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -33466,6 +38028,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 53.34 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 53.34 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 53.34 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 53.34 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 53.34 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33554,7 +38160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 312.42 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -33566,6 +38172,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 312.42 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 312.42 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 312.42 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 312.42 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 312.42 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -33649,6 +38299,50 @@
 		)
 		(property "Description" "USB serial converter, crystal-less, UART, SOIC-16"
 			(at 355.346 19.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 356.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 356.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C84681.html?s_z=n_q_CH340C"
+			(at 356.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 356.87 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33772,6 +38466,50 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 269.24 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 269.24 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 269.24 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -33995,7 +38733,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 69.85 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -34007,6 +38745,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 69.85 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 69.85 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 69.85 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 69.85 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -34086,6 +38868,50 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 152.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 152.4 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -34194,6 +39020,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 90.17 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 90.17 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 90.17 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 90.17 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "45eee293-35d5-4525-9c4d-983a3bfe8fb8")
 		)
@@ -34289,7 +39159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/43/CL10X106MO8NRNC_Spec.pdf"
 			(at 245.11 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -34301,6 +39171,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/m3n57zqz"
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4CfKrL3"
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C3039688.html?s_z=n_q_CL10X106MO8NRNC"
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 245.11 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -34603,7 +39517,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 351.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -34615,6 +39529,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 351.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 351.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 351.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 351.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 351.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -34685,7 +39643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 181.61 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -34697,6 +39655,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 181.61 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 181.61 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 181.61 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 181.61 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 181.61 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -34882,6 +39884,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/wz8zrbd2"
+			(at 90.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4amlTTH"
+			(at 90.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C131932.html?s_z=n_q_CD74HC4050M96"
+			(at 90.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 90.17 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "45eee293-35d5-4525-9c4d-983a3bfe8fb9")
 		)
@@ -34975,7 +40021,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -34987,6 +40033,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 372.11 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 372.11 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 372.11 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 372.11 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -35098,6 +40188,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/3zd4vcv8"
+			(at 231.14 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 231.14 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C15127.html?s_z=n_q_AO3401A"
+			(at 231.14 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "A&O"
+			(at 231.14 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "275371c0-3e9c-429c-a661-7b5ee8e367f5")
 		)
@@ -35173,6 +40307,50 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 269.24 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -35316,7 +40494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
 			(at 171.45 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -35328,6 +40506,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 171.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/jvndztp4"
+			(at 171.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4AVDvRU"
+			(at 171.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C278641.html?s_z=n_q_ERJ-3GEYJ472V"
+			(at 171.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 171.45 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -35395,7 +40617,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CATCAY.pdf"
 			(at 148.59 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -35408,6 +40630,50 @@
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
 			(at 148.59 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/frpq7drf"
+			(at 148.59 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4BdVHGX"
+			(at 148.59 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C840646.html?s_z=n_q_CAY16-1001F4LF"
+			(at 148.59 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 148.59 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35495,7 +40761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/43/CL10X106MO8NRNC_Spec.pdf"
 			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -35507,6 +40773,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 337.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/m3n57zqz"
+			(at 337.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4CfKrL3"
+			(at 337.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C3039688.html?s_z=n_q_CL10X106MO8NRNC"
+			(at 337.82 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -35575,7 +40885,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_6x6_mm_tact_switches.pdf"
 			(at 165.1 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -35587,6 +40897,50 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 165.1 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/qpww74bq"
+			(at 165.1 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4k1b6nL"
+			(at 165.1 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C4364294.html?s_z=n_q_1301.9302"
+			(at 165.1 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SCHURTER"
 			(at 165.1 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -35667,6 +41021,50 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket with two card detection pins"
+			(at 40.64 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/jqhdjhjt"
+			(at 40.64 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yTlvWR"
+			(at 40.64 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C585350.html?s_z=n_q_1040310811"
+			(at 40.64 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Molex"
 			(at 40.64 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -35842,7 +41240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 158.75 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -35865,6 +41263,50 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 158.75 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/mhzt525q"
+			(at 158.75 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YweZbR"
+			(at 158.75 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C94869.html?s_z=n_q_LTST-C190KRKT"
+			(at 158.75 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-on"
 			(at 158.75 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -36011,7 +41453,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwt.pdf"
 			(at 237.49 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -36023,6 +41465,50 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
+			(at 237.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/rmb7b01v"
+			(at 237.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fUuAIk"
+			(at 237.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C445070.html?s_z=n_q_UWT1E100MCL1GB"
+			(at 237.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
 			(at 237.49 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -36090,7 +41576,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.susumu.co.jp/dl/?filename=n_catalog_partition01_en.pdf&type=application/pdf"
 			(at 210.82 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -36103,6 +41589,50 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 210.82 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/5bn7c34f"
+			(at 210.82 236.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4B7h6kP"
+			(at 210.82 236.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C328642.html?s_z=n_q_RG1608P-152-B-T5"
+			(at 210.82 236.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
+			(at 210.82 236.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36193,6 +41723,50 @@
 				)
 			)
 		)
+		(property "Distributer1" "https://www.digikey.tw/short/57m2df7c"
+			(at 218.44 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/3YU1ClW"
+			(at 218.44 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C12889.html?s_z=n_q_B230A-13-F"
+			(at 218.44 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
+			(at 218.44 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ca9446d9-b2ed-4053-917a-5bdefa773ef1")
 		)
@@ -36252,7 +41826,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 58.42 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -36264,6 +41838,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 58.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/83fb34rj"
+			(at 58.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4yZ7ruG"
+			(at 58.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C127833.html?s_z=n_q_C0603C104K5RACTU"
+			(at 58.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 58.42 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -36356,6 +41974,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 269.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 269.24 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da79fd8f-a21a-4d10-86da-bc3588fd7218")
 		)
@@ -36425,6 +42087,50 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 269.24 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" ""
+			(at 269.24 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 269.24 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 269.24 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
 			(at 269.24 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -36602,6 +42308,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 175.26 30.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee69b81a-b6bb-4dfa-8a73-c6b4f733795f")
+		(property "Reference" "#PWR069"
+			(at 168.91 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.688 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6087989-7247-4cf0-9b76-3f6ad13377d6")
+		)
+		(instances
+			(project "atmega2560_devboard"
+				(path "/1ae7fd89-500e-4fd2-b715-bb2cd5acb10b"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 243.84 130.81 180)
 		(unit 1)
@@ -36643,7 +42426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.susumu.co.jp/dl/?filename=n_catalog_partition01_en.pdf&type=application/pdf"
 			(at 243.84 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36655,6 +42438,50 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/5bn7c34f"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4B7h6kP"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C328642.html?s_z=n_q_RG1608P-152-B-T5"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Susumu"
 			(at 243.84 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36745,6 +42572,50 @@
 				)
 			)
 		)
+		(property "Distributer1" ""
+			(at 171.45 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" ""
+			(at 171.45 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" ""
+			(at 171.45 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 171.45 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2718b425-1ef8-4fec-bb44-3d3c333f7a24")
 		)
@@ -36816,7 +42687,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 180.34 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -36828,6 +42699,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 180.34 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 180.34 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 180.34 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 180.34 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 180.34 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -36915,7 +42830,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 142.24 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -36927,6 +42842,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 142.24 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 142.24 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 142.24 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 142.24 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 142.24 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -37092,7 +43051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
 			(at 156.21 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -37104,6 +43063,50 @@
 			)
 		)
 		(property "Description" "4 resistor network, parallel topology, split"
+			(at 156.21 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/7b3dw9rj"
+			(at 156.21 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4fpCNno"
+			(at 156.21 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C192513.html?s_z=n_q_EXB-38V103JV"
+			(at 156.21 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 156.21 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -37269,7 +43272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1003_C0G_SMD"
 			(at 233.68 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -37281,6 +43284,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 233.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer1" "https://www.digikey.tw/short/zfh97vtw"
+			(at 233.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer2" "https://mou.sr/4up0oei"
+			(at 233.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributer3" "https://www.lcsc.com/product-detail/C452744.html?s_z=n_q_C0402C220J5GACTU"
+			(at 233.68 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
 			(at 233.68 43.18 0)
 			(hide yes)
 			(show_name no)
